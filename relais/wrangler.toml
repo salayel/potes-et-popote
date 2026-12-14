@@ -8,4 +8,4 @@ ALLOWED_ORIGINS = "https://salayel.github.io"
 # l'identifiant est rempli au déploiement (wrangler kv namespace create CARNET)
 [[kv_namespaces]]
 binding = "CARNET"
-id = "A_REMPLIR"
+id = "0d46c19f997844a4b7d8521affad6d04"

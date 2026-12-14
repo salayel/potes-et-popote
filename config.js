@@ -4,5 +4,5 @@
            Vide = les recettes ajoutées restent sur le téléphone (mode hors-ligne).
 */
 window.CONFIG = {
-  relais: ""
+  relais: "https://potes-et-popote.chalet-de-nifflon.workers.dev"
 };
