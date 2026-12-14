@@ -1,0 +1,11 @@
+name = "potes-et-popote"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://salayel.github.io"
+
+# l'identifiant est rempli au déploiement (wrangler kv namespace create CARNET)
+[[kv_namespaces]]
+binding = "CARNET"
+id = "A_REMPLIR"

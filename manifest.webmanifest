@@ -1,0 +1,13 @@
+{
+  "name": "Potes & Popote",
+  "short_name": "Potes & Popote",
+  "description": "Carnet de recettes entre potes. Testé, taché, validé.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F3EBDD",
+  "theme_color": "#E8432E",
+  "icons": [
+    { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

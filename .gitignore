@@ -1,0 +1,8 @@
+_archives/
+.claude/
+planche-*.jpg
+PROMPTS-IMAGES.md
+outils/
+relais/.wrangler/
+node_modules/
+.DS_Store
