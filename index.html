@@ -254,7 +254,7 @@ a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
 <noscript><p style="padding:20px;font-family:monospace">Ce carnet a besoin de JavaScript pour s'afficher.</p></noscript>
 
 <script src="config.js?v=2"></script>
-<script src="recettes.js?v=5"></script>
+<script src="recettes.js?v=6"></script>
 <script>
 (function(){
 const BASE = window.RECETTES || [];
@@ -399,7 +399,7 @@ function fiche(r){
     <div class="section-k"><span>Ingrédients</span><button id="raz">Tout décocher</button></div>
     <div class="bon" id="bon">${ticketIngredients(r)}</div>
 
-    <div class="section-k" style="margin-top:40px"><span>La marche <small>${r.etapes.length} étapes</small></span></div>
+    <div class="section-k" style="margin-top:40px"><span>La marche <small>${r.etapes.length} étape${r.etapes.length > 1 ? "s" : ""}</small></span></div>
     <ol class="etapes">
       ${r.etapes.map((e,k) => `<li><span class="no" aria-hidden="true">${String(k+1).padStart(2,"0")}</span>
         <div><p>${esc(e.t)}</p>${e.minuteur ? `<span class="minu">⏱ ${duree(e.minuteur)}</span>` : ""}</div></li>`).join("")}
@@ -589,7 +589,7 @@ function formulaire(r){
     app.innerHTML = `
     <div class="barre form-barre"><div class="wrap">
       <a href="${r ? "#/r/"+esc(r.slug) : "#/"}">← Annuler</a>
-      <span>${r ? "Modifier le bon" : "Nouveau bon"}</span>
+      <span>${r ? "Modifier la recette" : "Ma recette"}</span>
     </div></div>
     <main class="wrap form">
       <h1>${r ? "Modifier" : "Nouvelle"}<br><i>recette</i></h1>
@@ -665,7 +665,7 @@ function formulaire(r){
       ${erreurs.place ? `<p class="err" style="margin-top:18px">${erreurs.place}</p>` : ""}
       ${r ? `<button type="button" class="danger" id="f-suppr">Supprimer cette recette</button>` : ""}
     </main>
-    <div class="cta"><button id="f-ok">Enregistrer le bon <span class="fl">→</span></button></div>`;
+    <div class="cta"><button id="f-ok">${r ? "Enregistrer" : "Ajouter au carnet"} <span class="fl">→</span></button></div>`;
 
     const on = (sel, fn) => app.querySelectorAll(sel).forEach(b => b.onclick = () => { lire(); fn(b); });
     on("[data-cat]", b => { d.categorie = b.dataset.cat; dessiner(); });

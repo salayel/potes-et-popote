@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Potes & Popote · flyer</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:wght@400;700&family=Permanent+Marker&family=Inter:wght@400;600&display=block" rel="stylesheet">
+<style>
+@page{size:A4 portrait;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff}
+.page{width:210mm;height:297mm;position:relative;padding-top:30mm}
+.planche{width:210mm;height:148mm;display:flex;position:relative}
+.p{width:105mm;height:148mm;position:relative;overflow:hidden;padding:9mm 8mm}
+.dos{background:#F3EBDD;color:#1E1E1E}
+.une{background:#E8432E;color:#1E1E1E}
+.pli{position:absolute;left:105mm;top:-6mm;bottom:-6mm;border-left:.3mm dashed #999}
+.coupe{position:absolute;border-top:.3mm solid #999;width:210mm;left:0}
+.k{font:700 7.5pt 'Space Mono';letter-spacing:.12em;text-transform:uppercase}
+.une h1{font:400 40pt/0.86 'Archivo Black';margin:7mm 0 0;text-transform:uppercase;text-shadow:1.2mm 1.2mm 0 rgba(243,235,221,.55)}
+.une .et{color:#F3EBDD;text-shadow:none}
+.main{font-family:'Permanent Marker';color:#F3EBDD;font-size:15pt;transform:rotate(-3deg);display:inline-block;margin-top:5mm}
+.une .logo{position:absolute;right:6mm;bottom:9mm;width:44mm;transform:rotate(6deg)}
+.une .logo svg,.dos .qr svg{display:block;width:100%;height:auto}
+.une .bas{position:absolute;left:8mm;bottom:9mm;font:700 7pt 'Space Mono';color:#F3EBDD;letter-spacing:.1em}
+.dos h2{font:400 17pt/1 'Archivo Black';text-transform:uppercase;margin:3mm 0 4mm}
+.qr{width:46mm;border:.6mm solid #1E1E1E;box-shadow:1.5mm 1.5mm 0 #1E1E1E;background:#F3EBDD;transform:rotate(-2deg);margin:0 0 5mm 1mm}
+.dos ol{margin:0;padding:0;list-style:none;font:400 8.6pt/1.35 'Inter'}
+.dos li{display:flex;gap:2.5mm;margin-bottom:1.8mm}
+.dos li b{font:700 8pt 'Space Mono';color:#E8432E;flex:none;width:6mm}
+.code{position:absolute;left:8mm;right:8mm;bottom:9mm;border:.6mm solid #1E1E1E;padding:2.5mm 3mm;display:flex;align-items:flex-end;gap:3mm}
+.code span{font:700 7.5pt 'Space Mono';letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.code i{flex:1;border-bottom:.4mm dotted #1E1E1E;height:5mm}
+.url{font:400 6.5pt 'Space Mono';color:#6B655C;margin-top:2mm}
+.note{position:absolute;left:0;right:0;top:186mm;text-align:center;font:400 8pt 'Space Mono';color:#999}
+</style></head><body><div class="page">
+<div class="coupe" style="top:30mm"></div><div class="coupe" style="top:178mm"></div>
+<div class="planche">
+ <div class="p dos">
+  <span class="k">Ton carnet est en ligne</span>
+  <h2>Scanne,<br>cuisine,<br>ajoute.</h2>
+  <div class="qr" id="qr"></div>
+  <ol>
+   <li><b>01</b>28 recettes pour commencer, testées et tachées.</li>
+   <li><b>02</b>Mode cuisine : l'écran reste allumé, les minuteurs sont prêts.</li>
+   <li><b>03</b>Envoie le lien à tes potes : chacun peut ajouter sa recette.</li>
+  </ol>
+  <div class="url">salayel.github.io/potes-et-popote</div>
+  <div class="code"><span>Code du carnet</span><i></i></div>
+ </div>
+ <div class="p une">
+  <span class="k" style="color:#F3EBDD">Carnet de recettes entre potes</span>
+  <h1>Potes<br><span class="et">&amp;</span><br>Popote</h1>
+  <span class="main">testé, taché, validé</span>
+  <div class="logo" id="logo"></div>
+  <div class="bas">N°1 · Joyeux Noël</div>
+ </div>
+ <div class="pli"></div>
+</div>
+<div class="note">Découper le long des traits pleins, plier sur les pointillés, impression vers l'extérieur.</div>
+</div>
+<script>
+Promise.all(['cocotte.svg','qr-code.svg'].map(f=>fetch(f).then(r=>r.text()))).then(([c,q])=>{
+ document.getElementById('logo').innerHTML=c; document.getElementById('qr').innerHTML=q;});
+</script></body></html>

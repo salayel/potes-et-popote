@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 130" role="img" aria-label="Potes &amp; Popote">
+  <defs>
+    <filter id="cc-encre" x="-15%" y="-15%" width="130%" height="130%">
+      <feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="9" result="w"/>
+      <feDisplacementMap in="SourceGraphic" in2="w" scale="4.5" result="a"/>
+      <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="1" seed="5" result="g"/>
+      <feDisplacementMap in="a" in2="g" scale="2"/>
+    </filter>
+  </defs>
+  <g filter="url(#cc-encre)">
+    <rect x="18" y="28" width="104" height="84" fill="#F3EBDD" stroke="#1E1E1E" stroke-width="4.5"/>
+    <path d="M10 28h12M118 28h12M10 112h12M118 112h12M18 20v12M122 20v12M18 108v12M122 108v12" stroke="#1E1E1E" stroke-width="3.5"/>
+    <g stroke="#1E1E1E" stroke-width="5" fill="#E8432E" stroke-linejoin="round">
+      <path d="M30 112 v-40 a40 40 0 0 1 80 0 v40 z"/>
+    </g>
+    <path d="M23 66 h94" stroke="#1E1E1E" stroke-width="5" stroke-linecap="round"/>
+    <rect x="62" y="44" width="16" height="9" rx="3" fill="#1E1E1E"/>
+    <g fill="#F3EBDD" stroke="#1E1E1E" stroke-width="3.5"><ellipse cx="56" cy="90" rx="10.5" ry="12.5"/><ellipse cx="84" cy="90" rx="10.5" ry="12.5"/></g>
+    <g fill="#1E1E1E"><ellipse cx="58" cy="94" rx="5.5" ry="7.5"/><ellipse cx="86" cy="94" rx="5.5" ry="7.5"/></g>
+    <path d="M48 34c-4-6 4-10 0-17M70 30c-4-6 4-10 0-17M92 34c-4-6 4-10 0-17" stroke="#1E1E1E" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
